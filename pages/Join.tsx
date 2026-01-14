@@ -323,7 +323,7 @@ Declaration: I hereby declare that the details furnished above are true and corr
 
       </div>
     </div>
-    </div >
+
   );
 };
 
